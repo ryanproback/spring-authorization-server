@@ -47,7 +47,8 @@ public final class OAuth2RefreshTokenGenerator implements OAuth2TokenGenerator<O
 			return null;
 		}
 		if (isPublicClientForAuthorizationCodeGrant(context)) {
-			// Do not issue refresh token to public client
+			// Do not issue refresh tokens to public clients for authorization_code
+			// grants
 			return null;
 		}
 
